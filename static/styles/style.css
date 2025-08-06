@@ -1,0 +1,9 @@
+span {
+  font-style: italic;
+  color: #2c2cfe;
+}
+
+.bold-text {
+  font-weight: bold;
+  color: black;
+}
