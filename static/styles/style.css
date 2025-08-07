@@ -88,6 +88,20 @@ span {
   background-color: rgb(238, 238, 238);
 }
 
+.side-menu > p {
+  text-align: center;
+  margin-bottom: 0;
+  color: rgb(100, 100, 100);
+}
+
+.side-menu > div {
+  width: 100%;
+}
+
+.side-menu > div > img {
+  width: 100%;
+}
+
 .section {
   width: 82%;
 }
