@@ -1,3 +1,8 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
 span {
   font-style: italic;
   color: #2c2cfe;
@@ -6,4 +11,92 @@ span {
 .bold-text {
   font-weight: bold;
   color: black;
+}
+
+/* Content on the page */
+.text-on-page {
+  padding-left: 15px;
+}
+.list-container {
+  display: inline-block;
+  border-style: solid;
+  border-width: 0.5px;
+  padding-right: 12px;
+}
+
+.list-container > p {
+  text-align: center;
+  font-weight: bold;
+}
+
+.img-container {
+  float: right;
+  border-style: solid;
+  border-width: 0.3px;
+  padding: 6px;
+  margin-left: 10px;
+}
+
+.god-of-war-logo {
+  max-width: 280px;
+}
+
+.img-container > p {
+  background-color: rgb(193, 225, 255);
+  text-align: center;
+  font-weight: bold;
+  font-style: italic;
+  margin: 2px;
+}
+
+/* Upper navigation menu*/
+.navigation-container {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(221, 238, 255);
+}
+
+.navigation-container > nav > ul {
+  display: flex;
+  list-style: none;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+.navigation-container > nav > ul > li > a {
+  display: block;
+  padding: 10px;
+  border-style: solid;
+  border-width: 0.5px;
+}
+
+@media (max-width: 900px) {
+  .navigation-container {
+    flex-direction: column;
+  }
+}
+
+/* Page and navigation menus */
+.page {
+  display: flex;
+  justify-content: center;
+}
+
+.side-menu {
+  width: 14%;
+  background-color: rgb(238, 238, 238);
+}
+
+.section {
+  width: 82%;
+}
+
+.side-menu > ul {
+  list-style: none;
+  border-bottom-style: solid;
+  border-width: 0.5px;
+  margin: 10px;
+  padding: 0;
+  padding-left: 10px;
 }
